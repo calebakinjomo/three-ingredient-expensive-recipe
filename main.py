@@ -7,8 +7,8 @@ a three-ingredient home recipe that tastes expensive.
 import os
 
 ENTRY = (
-    "Spaghetti, three onions, salted butter: cook onions low 40 minutes "
-    "until mahogany-jammy, toss with pasta water till glossy "
+    "Spaghetti, three onions, salted butter: cook sliced onions low 40 min "
+    "till mahogany-jammy, toss pasta in its water till glossy "
     "— French onion soup as pasta."
 )
 
